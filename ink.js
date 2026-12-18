@@ -5,8 +5,8 @@ const still = () => reduced.matches || document.documentElement.classList.contai
 let last = 0, tick = 0;
 const lines = [
   'and I’m currently brewing something new',
-  'some Gaussian mixtures',
-  'not polyjuice this time',
+  'a forecast, not a promise',
+  'somewhere between a sentence and a receipt',
   'my 2014 portfolio says oi',
   'time limit exceeded, 2011',
   'a snark or two',
@@ -71,7 +71,6 @@ window.addEventListener('pointermove',ripple,{passive:true});
 window.addEventListener('blur',release);document.addEventListener('pointerleave',release);
 window.addEventListener('pointerup',release);
 window.addEventListener('resize',wave); reduced.addEventListener('change',sync);
-zen.hidden=false;
 zen.addEventListener('click',()=>{
   const on=document.documentElement.classList.toggle('zen');
   zen.setAttribute('aria-pressed',on);
