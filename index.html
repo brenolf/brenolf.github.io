@@ -1,3 +1,54 @@
-<!doctype html><html ng-app="breno"><head><meta charset="utf-8"><title>Breno Freitas</title><meta name="viewport" content="width=device-width"><meta name="application-name" content="Breno Lima de Freitas"><meta name="description" content="I'm a computer scientist based in Brazil. I look forward to working with you to build something great!"><meta property="og:url" content="http://breno.io"><meta property="og:type" content="website"><meta property="og:title" content="Breno Lima de Freitas"><meta property="og:description" content="I'm a computer scientist based in Brazil. I look forward to working with you to build something great!"><meta property="og:image" content="http://breno.io/assets/images/icons/apple-touch-icon-120x120.png"><link rel="apple-touch-icon-precomposed" sizes="57x57" href="assets/images/icons/apple-touch-icon-57x57.png"><link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/images/icons/apple-touch-icon-114x114.png"><link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/images/icons/apple-touch-icon-72x72.png"><link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/images/icons/apple-touch-icon-144x144.png"><link rel="apple-touch-icon-precomposed" sizes="60x60" href="assets/images/icons/apple-touch-icon-60x60.png"><link rel="apple-touch-icon-precomposed" sizes="120x120" href="assets/images/icons/apple-touch-icon-120x120.png"><link rel="apple-touch-icon-precomposed" sizes="76x76" href="assets/images/icons/apple-touch-icon-76x76.png"><link rel="apple-touch-icon-precomposed" sizes="152x152" href="assets/images/icons/apple-touch-icon-152x152.png"><link rel="icon" type="image/png" href="assets/images/icons/favicon-196x196.png" sizes="196x196"><link rel="icon" type="image/png" href="assets/images/icons/favicon-96x96.png" sizes="96x96"><link rel="icon" type="image/png" href="assets/images/icons/favicon-32x32.png" sizes="32x32"><link rel="icon" type="image/png" href="assets/images/icons/favicon-16x16.png" sizes="16x16"><link rel="icon" type="image/png" href="assets/images/icons/favicon-128.png" sizes="128x128"><meta name="msapplication-TileColor" content="#FFFFFF"><meta name="msapplication-TileImage" content="assets/images/icons/mstile-144x144.png"><meta name="msapplication-square70x70logo" content="assets/images/icons/mstile-70x70.png"><meta name="msapplication-square150x150logo" content="assets/images/icons/mstile-150x150.png"><meta name="msapplication-wide310x150logo" content="assets/images/icons/mstile-310x150.png"><meta name="msapplication-square310x310logo" content="assets/images/icons/mstile-310x310.png"><link rel="stylesheet" href="styles/vendor-c495654869.css"><link rel="stylesheet" href="styles/app-2c864bc133.css"></head><body><!--[if lt IE 10]>
- <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
- <![endif]--><div ui-view="" autoscroll="true"></div><script src="scripts/vendor-8f1c336d80.js"></script><script src="scripts/app-128fd9e6bc.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eadb">
+  <meta name="description" content="Breno is brewing something new. A little work in progress.">
+  <title>Breno — something is brewing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--paper:#f3eadb;--ink:#27251f;--red:#ed745b;--blue:#92b5a5;--yellow:#edc668;--lilac:#b7a5c7;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif;--mono:'DM Mono',monospace}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);min-height:100svh;overflow-x:hidden}.page{min-height:100svh;position:relative;display:grid;grid-template-rows:auto 1fr auto;padding:28px clamp(22px,5vw,76px) 22px;isolation:isolate}.page:before{content:"";position:absolute;inset:14px;border:1px solid #27251f25;pointer-events:none;z-index:-1}.top,.bottom{display:flex;align-items:center;justify-content:space-between;font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase}.brand{font-weight:500}.status{display:flex;align-items:center;gap:9px}.dot{width:8px;height:8px;border-radius:50%;background:#829779;box-shadow:0 0 0 4px #82977920}.main{width:min(1120px,100%);margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(20px,5vw,70px);padding:55px 0 60px}.copy{position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:12px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.13em;color:#615a4d}.eyebrow:before{content:"";width:30px;height:1px;background:var(--red)}h1{font-size:clamp(66px,9vw,126px);line-height:.86;letter-spacing:-.09em;margin:28px 0 32px;font-weight:600}h1 span{display:block}h1 .hello{font:italic 600 .66em var(--serif);letter-spacing:-.07em;margin:0 0 9px 7px}h1 .name{color:var(--red)}.message{font:clamp(19px,2.2vw,25px)/1.45 var(--serif);max-width:390px;margin:0}.message em{color:#597c6a}.note{margin-top:35px;display:inline-flex;align-items:center;gap:10px;background:#fff9ee;border:1px solid #27251f25;padding:11px 15px;box-shadow:3px 3px 0 #27251f12;font:11px var(--mono);transform:rotate(-1.5deg)}.note b{font-weight:500;color:var(--red)}.art{position:relative;width:min(100%,480px);justify-self:center;aspect-ratio:1;display:grid;place-items:center}.sun{position:absolute;width:74%;aspect-ratio:1;border-radius:50%;background:#edc668;top:9%;left:13%;}.orbit{position:absolute;inset:3%;border:1px solid #27251f40;border-radius:50%;transform:rotate(-22deg) scaleY(.73)}.orbit:after{content:"✳";position:absolute;left:9%;top:23%;font-size:35px;color:var(--red);background:var(--paper);line-height:1}.portrait{position:relative;width:70%;height:77%;z-index:1;overflow:visible}.portrait .part{transform-box:fill-box;transform-origin:center;animation:gather 1.15s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--delay,0s)}.portrait .head{--delay:.15s}.portrait .hair{--delay:.3s}.portrait .ear{--delay:.44s}.portrait .eye{--delay:.52s}.portrait .brow{--delay:.65s}.portrait .nose{--delay:.7s}.portrait .smile{--delay:.77s}.portrait .neck{--delay:.35s}.portrait .shirt{--delay:.24s}.portrait .spark{--delay:.85s}.portrait .scatter{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0;animation:scatter-in .6s .7s ease-out forwards}.scribble{position:absolute;z-index:2;right:2%;bottom:12%;font:italic 600 clamp(20px,3vw,30px) var(--serif);color:#5b7966;transform:rotate(-9deg)}.sticker{position:absolute;z-index:2;top:19%;right:3%;background:#fff9ee;padding:12px 13px;border:1px solid #27251f25;font:10px/1.5 var(--mono);transform:rotate(6deg);box-shadow:3px 3px 0 #27251f12}.sticker strong{display:block;color:var(--red);font-weight:500}.bottom{border-top:1px solid #27251f25;padding-top:15px;color:#6a6459}.bottom .made{font:italic 14px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}.bottom .year{font-size:10px}
+    @keyframes gather{0%{opacity:0;transform:translate(var(--dx,0),var(--dy,0)) rotate(var(--r,0deg)) scale(.6)}75%{opacity:1}100%{opacity:1;transform:none}}@keyframes scatter-in{to{opacity:1;transform:translate(0) rotate(0)}}
+    @media(max-width:680px){.page{padding:22px 24px 18px}.page:before{inset:9px}.main{grid-template-columns:1fr;padding:48px 0 40px;gap:30px}.copy{padding-left:5px}h1{font-size:clamp(68px,17vw,108px);margin:23px 0 25px}.message{max-width:310px}.note{margin-top:24px}.art{width:min(84vw,360px);grid-row:1}.sun{top:8%}.sticker{right:-1%;top:13%}.scribble{right:0;bottom:8%}.bottom{font-size:9px}.bottom .made{font-size:12px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top"><span class="brand">Breno Lima de Freitas</span><span class="status"><i class="dot"></i> A little something is brewing</span></header>
+    <main class="main">
+      <section class="copy" aria-labelledby="hello">
+        <div class="eyebrow">A small note from the studio</div>
+        <h1 id="hello"><span class="hello">hi, I am</span><span class="name">Breno<span aria-hidden="true">.</span></span></h1>
+        <p class="message">And I’m currently <em>brewing something new.</em><br>A fresh little corner of the internet is on its way.</p>
+        <div class="note"><span>✳</span> <span><b>WORK IN PROGRESS</b> &nbsp; please pop back soon</span></div>
+      </section>
+      <div class="art" role="img" aria-label="A playful illustrated portrait of Breno, made from colorful shapes">
+        <div class="sun"></div><div class="orbit"></div>
+        <svg class="portrait" viewBox="0 0 300 340" aria-hidden="true">
+          <g class="part scatter" style="--x:-110px;--y:-45px;--r:-35deg"><path d="M22 112l-15-18 25 2z" fill="#ed745b"/></g>
+          <g class="part scatter" style="--x:95px;--y:-72px;--r:40deg"><circle cx="270" cy="93" r="12" fill="#92b5a5"/></g>
+          <g class="part scatter" style="--x:110px;--y:45px;--r:70deg"><path d="M265 244l18-10-5 23z" fill="#b7a5c7"/></g>
+          <path class="part shirt" style="--dx:0px;--dy:100px;--r:12deg" d="M52 330c4-62 37-88 98-88s94 26 98 88z" fill="#92b5a5"/>
+          <path class="part neck" style="--dx:20px;--dy:80px" d="M117 230h66v57q-33 24-66 0z" fill="#d99875"/>
+          <path class="part ear" style="--dx:-40px;--dy:5px;--r:-20deg" d="M67 146q-30-10-27 22t31 26m161-48q30-10 27 22t-31 26" fill="#e5aa88"/>
+          <path class="part head" style="--dx:15px;--dy:-60px;--r:8deg" d="M150 45c-57 0-91 37-91 103 0 67 37 112 91 112s91-45 91-112c0-66-34-103-91-103" fill="#f1bd98"/>
+          <path class="part hair" style="--dx:-20px;--dy:-80px;--r:-12deg" d="M60 131C52 66 85 32 151 34c57 1 92 38 88 99-13-18-27-28-49-33-34 17-82 18-126 7z" fill="#39332d"/>
+          <path class="part brow" style="--dx:-10px;--dy:-20px" d="M88 145q22-17 43-3m39 0q21-14 43 3" fill="none" stroke="#39332d" stroke-width="7" stroke-linecap="round"/>
+          <g class="part eye" style="--dx:0px;--dy:15px"><ellipse cx="111" cy="166" rx="7" ry="9" fill="#39332d"/><ellipse cx="189" cy="166" rx="7" ry="9" fill="#39332d"/></g>
+          <path class="part nose" style="--dx:15px;--dy:-10px" d="M149 164q-2 34-13 39 13 9 27 0" fill="none" stroke="#d99875" stroke-width="4" stroke-linecap="round"/>
+          <path class="part smile" style="--dx:-10px;--dy:20px" d="M127 218q23 20 46 0" fill="none" stroke="#a75250" stroke-width="5" stroke-linecap="round"/>
+          <g class="part spark" style="--dx:15px;--dy:-30px"><path d="M246 79v17m-8-8h17" stroke="#ed745b" stroke-width="4" stroke-linecap="round"/></g>
+        </svg>
+        <div class="sticker"><strong>✳ CURRENTLY</strong>making a mess<br>in the best way</div>
+        <div class="scribble">see you soon! ↗</div>
+      </div>
+    </main>
+    <footer class="bottom"><span>Independent internet, in the making</span><span class="made">made with a little anticipation</span><span class="year">© 2025—26</span></footer>
+  </div>
+</body>
+</html>
