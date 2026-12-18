@@ -4,39 +4,48 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4ead8">
-  <meta name="description" content="Hi, I'm Breno. I'm currently brewing something new.">
-  <title>Breno — something new is brewing</title>
+  <meta name="description" content="Hi, I’m Breno. I’m currently brewing something new.">
+  <title>Hi, I’m Breno</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,100,1;9..144,900,100,1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,100,1;9..144,900,100,1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="site">
-    <header class="topline"><a class="wordmark" href="#top">breno<span>✳</span></a><span class="topline-note">an internet place, in progress</span><span class="edition">EST. SOMETIME AGO &nbsp; / &nbsp; NOW: WIP</span></header>
-    <main id="top">
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <pattern id="patch" width="160" height="240" patternUnits="userSpaceOnUse">
+        <rect width="160" height="240" fill="#e9b5b3"/>
+        <path d="M0 0h80v120H0z" fill="#2045ce"/>
+        <path d="M160 0H80v120h80z" fill="#2045ce"/>
+        <path d="M0 120Q0 40 80 40Q160 40 160 120Z" fill="#ffebc8"/>
+        <path d="M24 120Q24 64 80 64Q136 64 136 120Z" fill="#f32219"/>
+        <path d="M48 120Q48 88 80 88Q112 88 112 120Z" fill="#ffebc8"/>
+        <path d="M0 120h160v120H0z" fill="#e9b5b3"/>
+        <path d="M0 180L40 120l40 60-40 60zm80 0l40-60 40 60-40 60z" fill="#ffebc8"/>
+        <path d="M17 180l23-35 23 35-23 35zm80 0l23-35 23 35-23 35z" fill="#008438"/>
+      </pattern>
+    </defs>
+  </svg>
+  <main class="page">
+    <div class="edge edge-left" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice"><rect width="100%" height="100%" fill="url(#patch)"/></svg></div>
+    <div class="edge edge-right" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice"><rect width="100%" height="100%" fill="url(#patch)"/></svg></div>
+    <div class="composition">
+      <div class="top-pattern" aria-hidden="true"><div class="top-pattern-track"><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span></div></div>
       <section class="hero" aria-labelledby="intro">
-        <div class="hero-copy">
-          <div class="label"><span class="label-star">✳</span> A LITTLE HELLO FROM ME TO YOU <span>↘</span></div>
-          <h1 id="intro"><span class="hi">hi, I am</span><span class="name" aria-label="Breno"><span>B</span><span>r</span><span>e</span><span>n</span><span>o</span><i>!</i></span></h1>
-          <div class="intro-bottom"><p>And I’m currently brewing<br><em>something new.</em></p><span class="drawn-arrow" aria-hidden="true">↝</span></div>
-          <div class="tag">PLEASE EXCUSE THE CREATIVE MESS <span>✳</span></div>
+        <div class="copy">
+          <h1 id="intro"><span>hi, I am</span><strong>Breno<span class="punctuation">.</span></strong></h1>
+          <p>and I’m currently brewing <em>something new.</em></p>
         </div>
-        <div class="portrait-panel">
-          <div class="panel-top"><span>FIG. 01</span><span>A WORK IN PROGRESS, TOO</span><span>✳</span></div>
-          <div class="portrait-stage"><div class="portrait-ring"></div><span class="floating flower" aria-hidden="true">✿</span><span class="floating diamond" aria-hidden="true">◆</span><span class="floating plus" aria-hidden="true">✳</span><img src="portrait.svg" alt="A colorful illustrated portrait of Breno"></div>
-          <div class="panel-bottom"><span>PIECES OF ME</span><span>↗</span><span>COMING TOGETHER</span></div>
+        <div class="portrait-wrap">
+          <div class="side-motif motif-left" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
+          <img class="portrait" src="portrait.svg" alt="A colorful illustrated portrait of Breno">
+          <div class="side-motif motif-right" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
         </div>
       </section>
-      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>UNDER CONSTRUCTION <b>✳</b> SOMETHING GOOD IS BREWING <b>✳</b> UNDER CONSTRUCTION <b>✳</b> SOMETHING GOOD IS BREWING <b>✳</b>&nbsp;</span><span>UNDER CONSTRUCTION <b>✳</b> SOMETHING GOOD IS BREWING <b>✳</b> UNDER CONSTRUCTION <b>✳</b> SOMETHING GOOD IS BREWING <b>✳</b>&nbsp;</span></div></div>
-      <section class="patchwork" aria-label="A little more about what's coming">
-        <div class="patch pattern" aria-hidden="true"><span>✿</span><span>✿</span><span>✿</span><span>✿</span><span>✿</span><span>✿</span><span>✿</span><span>✿</span><span>✿</span></div>
-        <div class="patch message"><span class="small-label">A NOTE TO SELF (AND YOU)</span><p>Good things take<br><em>a little time.</em></p><span class="message-end">SO, LET’S SEE WHAT GROWS &nbsp; ↗</span></div>
-        <div class="patch stamp"><div class="stamp-inner"><span>NOT QUITE READY</span><strong>but<br>getting<br>there<span>✳</span></strong><span>ONE LITTLE PIECE AT A TIME</span></div></div>
-        <div class="patch checker" aria-hidden="true"></div>
-      </section>
-    </main>
-    <footer><span>BRENO LIMA DE FREITAS</span><span>MADE OF MANY LITTLE PIECES <b>✳</b></span><span>SEE YOU SOON! ↗</span></footer>
-  </div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b>&nbsp;</span><span>SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b>&nbsp;</span></div></div>
+      <div class="bottom-pattern" aria-hidden="true"><div class="arches"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="diamonds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="arches arches-flipped"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </main>
 </body>
 </html>
