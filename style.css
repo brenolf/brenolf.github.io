@@ -89,3 +89,7 @@ nav a:is(:hover,:focus-visible,:active) svg { transform: translateY(-2px) rotate
 .zen #torso path[fill]:not([fill="none"]) {fill:#678bb1;}
 .zen #torso :is(#wave-left,#wave-right,#inlay-1,#inlay-3,#inlay-5) {fill:#fff;}
 .zen .ribbon::after {content:''; position:absolute; inset:17px 0; border-block:1px solid #91adcb; pointer-events:none;}
+
+.profile { max-width: 56ch; margin: 0 auto 12px; color: var(--ink); font: 14px/1.5 system-ui, sans-serif; }
+.profile summary { width:fit-content; margin:auto; padding:.35em; cursor:pointer; font:12px var(--mono); }
+.profile a { color:inherit; }

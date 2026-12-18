@@ -1,0 +1,17 @@
+# Breno Lima de Freitas
+
+> Breno Lima de Freitas (Breno Freitas, @brenolf) is a machine learning engineer. This is his personal website, not a product or company. The current homepage is a work in progress.
+
+## Profile
+- [Personal website](https://breno.io/): Interactive illustrated portrait, brief bio, and contact links. The About Breno section is readable without JavaScript.
+- [GitHub](https://github.com/brenolf): Open-source projects and code.
+- [LinkedIn](https://www.linkedin.com/in/brenolf/): Professional profile.
+- [Bluesky](https://bsky.app/profile/breno.io) and [X](https://x.com/brenozoid): Social profiles.
+
+## Selected work
+- [Polyjuice](https://github.com/brenolf/polyjuice): Historical utility for converting JSHint and JSCS configurations to ESLint configurations and vice versa. No longer maintained.
+- [Programming Problems](https://github.com/brenolf/programming-contests): Programming contest and online judge solutions collected since 2011.
+
+## Research
+- [Aprendiz de Descritores de Mistura Gaussiana](https://github.com/brenolf/brenolf.github.io/blob/e10bce9e5d04f76a318ecd15d8ad73bc406b5c5a/assets/pdf/msc.pdf): Master's defense slides on Gaussian mixtures and minimum description length (UFSCar, 2017; Portuguese).
+- [Hypohamiltonian Snarks Have a 5-Flow](https://github.com/brenolf/brenolf.github.io/blob/e10bce9e5d04f76a318ecd15d8ad73bc406b5c5a/assets/pdf/freitas-silva-lucchesi-15.pdf): Graph theory paper with Cândida Nunes da Silva and Cláudio L. Lucchesi.
