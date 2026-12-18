@@ -3,49 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4ead8">
-  <meta name="description" content="Hi, I’m Breno. I’m currently brewing something new.">
-  <title>Hi, I’m Breno</title>
+  <meta name="theme-color" content="#f4ebd9">
+  <meta name="description" content="Hi, I am Breno, and I’m currently brewing something new.">
+  <title>hi, I am Breno</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,100,1;9..144,900,100,1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="module" src="ink.js"></script>
 </head>
 <body>
-  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <defs>
-      <pattern id="patch" width="160" height="240" patternUnits="userSpaceOnUse">
-        <rect width="160" height="240" fill="#e9b5b3"/>
-        <path d="M0 0h80v120H0z" fill="#2045ce"/>
-        <path d="M160 0H80v120h80z" fill="#2045ce"/>
-        <path d="M0 120Q0 40 80 40Q160 40 160 120Z" fill="#ffebc8"/>
-        <path d="M24 120Q24 64 80 64Q136 64 136 120Z" fill="#f32219"/>
-        <path d="M48 120Q48 88 80 88Q112 88 112 120Z" fill="#ffebc8"/>
-        <path d="M0 120h160v120H0z" fill="#e9b5b3"/>
-        <path d="M0 180L40 120l40 60-40 60zm80 0l40-60 40 60-40 60z" fill="#ffebc8"/>
-        <path d="M17 180l23-35 23 35-23 35zm80 0l23-35 23 35-23 35z" fill="#008438"/>
-      </pattern>
-    </defs>
-  </svg>
-  <main class="page">
-    <div class="edge edge-left" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice"><rect width="100%" height="100%" fill="url(#patch)"/></svg></div>
-    <div class="edge edge-right" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice"><rect width="100%" height="100%" fill="url(#patch)"/></svg></div>
-    <div class="composition">
-      <div class="top-pattern" aria-hidden="true"><div class="top-pattern-track"><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span><span>✦</span><span>◆</span></div></div>
-      <section class="hero" aria-labelledby="intro">
-        <div class="copy">
-          <h1 id="intro"><span>hi, I am</span><strong>Breno<span class="punctuation">.</span></strong></h1>
-          <p>and I’m currently brewing <em>something new.</em></p>
-        </div>
-        <div class="portrait-wrap">
-          <div class="side-motif motif-left" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
-          <img class="portrait" src="portrait.svg" alt="A colorful illustrated portrait of Breno">
-          <div class="side-motif motif-right" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
-        </div>
-      </section>
-      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b>&nbsp;</span><span>SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b> SOMETHING NEW IS BREWING <b>✳</b>&nbsp;</span></div></div>
-      <div class="bottom-pattern" aria-hidden="true"><div class="arches"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="diamonds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="arches arches-flipped"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-    </div>
+  <button type="button" class="zen-toggle" aria-pressed="false" hidden><span aria-hidden="true"></span> Zen mode</button>
+  <div class="ribbon ribbon-top" aria-hidden="true">
+    <svg class="tape"><defs><path id="hello-baseline" d="M0 45H3600"/></defs><path class="band" d="M0 36H3600"/><text><textPath href="#hello-baseline" id="hello-words">hi, I am</textPath></text></svg>
+  </div>
+  <main>
+    <section class="sleeve" aria-labelledby="intro">
+      <div class="wallpaper" aria-hidden="true"></div>
+      <h1 id="intro" aria-label="hi, I am Breno">
+        <span class="name">
+          <svg viewBox="0 0 580 150" aria-hidden="true" fill="currentColor" fill-rule="evenodd">
+            <path id="letter-b" d="M2 2H62Q107 2 107 40Q107 59 91 69Q113 78 113 104Q113 148 65 148H2ZM42 34V59H58Q69 59 69 46Q69 34 58 34ZM42 88V115H60Q73 115 73 101Q73 88 60 88Z"/>
+            <path id="letter-r" d="M120 2H185Q234 2 234 50Q234 81 210 93L241 148H194L163 94V148H120ZM163 36V67H178Q192 67 192 51Q192 36 178 36Z"/>
+            <path id="letter-e" d="M247 2H339V36H288V58H333V91H288V114H341V148H247Z"/>
+            <path id="letter-n" d="M348 2H387L428 72V2H468V148H430L389 77V148H348Z"/>
+            <path id="letter-o" d="M475 52Q475 0 526 0Q578 0 578 52V98Q578 150 526 150Q475 150 475 98ZM516 49V101Q516 116 526 116Q537 116 537 101V49Q537 34 526 34Q516 34 516 49Z"/>
+          </svg>
+        </span>
+      </h1>
+      <figure><img src="portrait.svg" width="1254" height="1254" alt="Breno, illustrated in curls, silver glasses and a diamond-patterned shirt"></figure>
+    </section>
   </main>
+  <div class="ribbon">
+    <p class="sr-only">And I’m currently brewing something new.</p>
+    <svg class="tape" aria-hidden="true"><defs><path id="baseline" d="M0 45H3600"/></defs><path class="band" d="M0 36H3600"/><text><textPath href="#baseline" id="words">and I’m currently brewing something new</textPath></text></svg>
+  </div>
+  <footer><nav aria-label="Socials and contact">
+    <a href="https://github.com/brenolf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/brenolf/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+    <a href="https://bsky.app/profile/breno.io"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>Bluesky</a>
+    <a href="https://x.com/brenozoid"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a>
+    <a href="mailto:breno@breno.io"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></g></svg>Email</a>
+  </nav></footer>
 </body>
 </html>
